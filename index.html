@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/bootstrap.css">
+    <link rel="stylesheet" href="./css/style.css">
+        <link rel="stylesheet" href="./css/all.min.css">
+
+</head>
+<body>
+<nav class="navbar navbar-expand-lg bg-white py-3">
+  <div class="container">
+    
+    <div class="d-flex align-items-center">
+      <div class="text-white p-2 rounded-circle me-3" style="width: 45px; height: 45px; display: flex; align-items: center; justify-content: center; background: linear-gradient(to bottom right, #ff6b6b, #f06595);">
+        <i class="fa-solid fa-utensils"></i>
+      </div>
+      <div>
+        <h5 class="mb-0 fw-bold">What's For Dinner</h5>
+        <small class="text-muted">Your daily meal inspiration</small>
+      </div>
+    </div>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarContent">
+<div class="d-flex align-items-center gap-3 fs-5 ms-auto mt-3 mt-lg-0">
+  <i class="fa-solid fa-bookmark text-secondary nav-icon-hover"></i>
+  <i class="fa-solid fa-clock-rotate-left text-secondary nav-icon-hover"></i>
+  <i class="fa-solid fa-gear text-secondary nav-icon-hover"></i>
+  <img src="./images/avatar-4.jpg" class="rounded-circle border border-warning" width="40" height="40" alt="Profile">
+</div>    </div>
+    
+  </div>
+</nav>
+<div class="container py-4 vh-100">
+ 
+ 
+  <div class="main-card row g-0">
+ 
+    <div class="col-12 col-md-4 p-3 border-end">
+      <img id="mealImage" class="meal-photo" src="" alt="meal photo" />
+ 
+      <p class="text-center mt-2 mb-1">
+        ⭐ <span id="mealRating"></span> (<span id="mealReviews"></span> reviews)
+      </p>
+ 
+      <div class="row mt-2">
+        <div class="col-4 stat-box">
+          <div class="stat-icon" style="background:#f973161a;">
+            <i class="fa-regular fa-clock" style="color:#f97316;"></i>
+          </div>
+          <small class="d-block">Prep Time</small>
+          <strong id="prepTime"></strong>
+        </div>
+        <div class="col-4 stat-box">
+          <div class="stat-icon" style="background:#dc26261a;">
+            <i class="fa-solid fa-fire" style="color:#dc2626;"></i>
+          </div>
+          <small class="d-block">Cook Time</small>
+          <strong id="cookTime"></strong>
+        </div>
+        <div class="col-4 stat-box">
+          <div class="stat-icon" style="background:#2563eb1a;">
+            <i class="fa-solid fa-users" style="color:#2563eb;"></i>
+          </div>
+          <small class="d-block">Servings</small>
+          <strong id="servings"></strong>
+        </div>
+      </div>
+    </div>
+ 
+ 
+    <div class="col-12 col-md-8 p-3">
+      <p id="mealDescription"></p>
+ 
+      <div id="warningBanner" class="warning-banner mb-3" style="display:none;">
+        ⚠️ <strong>Extended Preparation Time</strong><br />
+        This recipe requires more than 45 minutes to prepare.
+      </div>
+ 
+      <div class="mb-3">
+        <button class="tab-btn active" onclick="switchTab('ingredients')">
+          <i class="fa-solid fa-list-check"></i> Ingredients
+        </button>
+        <button class="tab-btn" onclick="switchTab('instructions')">
+          <i class="fa-solid fa-book-open"></i> Instructions
+        </button>
+        <button class="tab-btn" onclick="switchTab('nutrition')">
+          <i class="fa-solid fa-fire-flame-curved"></i> Nutrition
+        </button>
+        <button class="tab-btn" onclick="switchTab('tips')">
+          <i class="fa-solid fa-hat-chef"></i> Chef's Tips
+        </button>
+      </div>
+ 
+ 
+      <div id="tabIngredients"></div>
+      <div id="tabInstructions" style="display:none;"></div>
+      <div id="tabNutrition" style="display:none;"></div>
+      <div id="tabTips" style="display:none;"></div>
+ 
+      <button class="btn btn-random mt-3" onclick="pickRandomMeal()">
+        🔀 Try Another Recipe
+      </button>
+    </div>
+  </div>
+</div>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+</html>
